@@ -1,0 +1,316 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    background-color: #0a0f2c;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90vh;
+    padding: 0 60px;
+
+    background: radial-gradient(circle at left, #0a0f2c, #020617);
+}
+
+/* Text kiri */
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 80px;
+    margin-bottom: 15px;
+}
+
+.hero-text h3 {
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Foto kanan */
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Logo highlight */
+.highlight {
+    font-family: 'Playfair Display';
+    font-weight: bold;
+    font-size: 30px;
+    color: #00aaff;
+}
+
+/* Background lebih keren */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90vh;
+    padding: 0 60px;
+
+    background: radial-gradient(circle at 20% 50%, #0f1c4d, #020617 70%);
+}
+
+/* Tambah efek glow */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #00adb5;
+    filter: blur(150px);
+    opacity: 0.2;
+    top: 20%;
+    left: 10%;
+}
+
+/* Fix posisi */
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Foto */
+.hero-image img {
+    width: 350px;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 10px;
+
+    /* efek glow */
+    box-shadow: 0 0 25px rgba(0, 11, 38, 0.7);
+}
+
+/* Hover foto (opsional keren) */
+.hero-image img {
+    transition: 0.3s;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+}
+
+
+/*GALLERY */
+
+/* Title Gallery */
+.gallery-title {
+    text-align: center;
+    padding: 40px 20px;
+    background: radial-gradient(circle at 20% 50%, #0f1c4d, #020617 70%);
+    color: white;
+}
+
+/* Grid Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px;
+    background-color: #020617;
+}
+
+/* Foto */
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+
+    /* glow */
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.5);
+
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0, 173, 181, 0.9);
+}
+
+
+/* BLOG */
+
+/* Title Blog */
+.blog-title {
+    text-align: center;
+    padding: 55px 30px;
+    background: radial-gradient(circle at 20% 50%, #0f1c4d, #020617 70%);
+    color: white;
+}
+
+/* Container blog */
+.blog {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    background-color: #020617;
+}
+
+/* Card artikel */
+.card {
+    background-color: #0f172a;
+    padding: 20px;
+    border-radius: 10px;
+
+    /* glow */
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.3);
+
+    transition: 0.3s;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Hover */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(0, 173, 181, 0.8);
+}
+
+/* CONTACT */
+
+/* Title Contact */
+.contact-title {
+    text-align: center;
+    padding: 70px 40px;
+    background: radial-gradient(circle at 20% 50%, #0f1c4d, #020617 70%);
+    color: white;
+}
+
+/* Layout */
+.contact {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+    background-color: #020617;
+}
+
+/* Info kiri */
+.contact-info {
+    flex: 1;
+    background-color: #0f172a;
+    padding: 25px;
+    border-radius: 30px;
+
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.3);
+}
+
+/* Form kanan */
+.contact-form {
+    flex: 1;
+    background-color: #0f172a;
+    padding: 20px;
+    border-radius: 30px;
+
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.3);
+}
+
+/* Input */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Button */
+.contact-form button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #00adb5;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hover button */
+.contact-form button:hover {
+    background-color: #0077b6;
+}
+
+
+/* Container info */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Setiap baris */
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #020617;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+/* Label kiri */
+.info-item span {
+    font-weight: bold;
+}
+
+/* Link kanan */
+.info-item a {
+    color: #00adb5;
+    text-decoration: none;
+}
+
+/* Hover */
+.info-item a:hover {
+    text-decoration: underline;
+}

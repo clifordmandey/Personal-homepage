@@ -49,15 +49,21 @@
         <div class="contact-form">
             <h2>Kirim Pesan</h2>
 
-            <form>
-                <input type="text" placeholder="Nama" required>
-                <input type="email" placeholder="Email" required>
-                <textarea placeholder="Pesan" rows="5" required></textarea>
-                <button type="submit">Kirim</button>
+            <form onsubmit="kirimPesan(event)">
+                <input type="text" id="nama" placeholder="Nama" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <textarea id="pesan" placeholder="Pesan" rows="5" required></textarea>
+                 <button type="submit">Kirim</button>
             </form>
         </div>
 
     </section>
+    
+<div id="notif">
+    Pesan berhasil dikirim!
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
